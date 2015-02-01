@@ -9,7 +9,7 @@
 
 # RowID
 
-The row ID native type is a signed java long.  The value in this table is a hashed (murmur3a, 128bit) representation of this value.   
+The row ID native type is a signed java long.  The value in this table is a hashed (murmur3a, 128bit, int 1 for the seed) representation of this value.   
 
 
 # Column
