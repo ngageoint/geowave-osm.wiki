@@ -97,7 +97,7 @@ The column qualifier consists of the UTF-8 encoded bytes for the following value
   * users id
 * vis
   * osm visibility value
-* rel
+* ref
   * avro serialized object with the following members
     * nodes = long[]
     * ways  = long[]
